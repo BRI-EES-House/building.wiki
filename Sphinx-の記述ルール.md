@@ -56,8 +56,18 @@ Appendix のレベルは節（レベル１）である。Appendixの前にはPDF
 単位を記述する際、m<sup>2</sup> や m<sup>3</sup> はよく使うため、文章の冒頭に下記のように置換コードを記述する。
 
 ```
-.. |m2| replace:: m\ :sup:`2` \
-.. |m3| replace:: m\ :sup:`3` \
+.. |m2| replace:: m :sup:`2`
+.. |m3| replace:: m :sup:`3`
+```
+
+また、日付・時刻・その他サフィックスにおける数式記号ついても置換コードを用いる。
+
+```
+.. |d| replace:: :math:`d`
+.. |t| replace:: :math:`t`
+.. |i| replace:: :math:`i`
+.. |j| replace:: :math:`j`
+.. |r| replace:: :math:`r`
 ```
 
 なお、この略記方法は前後にスペースを必要とする。
